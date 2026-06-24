@@ -1,0 +1,111 @@
+{
+  "query": "某AI公司推出了可以完全替代医生的系统，已经在全国医院强制使用。",
+  "core_facts": {
+    "subjects": [
+      "某AI公司推出了可以完全替代医生",
+      "已经在全国医院"
+    ],
+    "times": [],
+    "locations": [
+      "已经在全国医院"
+    ],
+    "claim_sentences": [
+      "某AI公司推出了可以完全替代医生的系统，已经在全国医院强制使用"
+    ]
+  },
+  "rumor_score": 0.3084,
+  "rumor_risk": "中等谣言风险",
+  "ai_generation_score": 0.48,
+  "ai_generation_risk": "中等 AI 生成风险",
+  "component_scores": {
+    "authoritative_missing": 0.0,
+    "refutation_hit": 0.1507,
+    "cross_platform_contradiction": 1.0,
+    "historical_similarity": 0.1447,
+    "propagation_anomaly": 0.25,
+    "ai_generation_suspected": 0.48
+  },
+  "reasons": [
+    "不同来源对该信息的立场存在冲突。",
+    "文本包含 AI、深度伪造、夸张结论或模板化表达等 AI 生成风险信号。"
+  ],
+  "evidence_count": 5,
+  "matched_evidence": [
+    {
+      "evidence_id": "ev_0005409",
+      "source_type": "weibo_post",
+      "platform": "微博",
+      "title": "#全国首例ai医疗误诊诉讼案系谣言#",
+      "claim_text": "#全国首例ai医疗误诊诉讼案系谣言#",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9B%BD%E9%A6%96%E4%BE%8Bai%E5%8C%BB%E7%96%97%E8%AF%AF%E8%AF%8A%E8%AF%89%E8%AE%BC%E6%A1%88%E7%B3%BB%E8%B0%A3%E8%A8%80%23",
+      "label": "",
+      "stance": "refute",
+      "credibility": "low",
+      "publish_time": "2025年04月12日 20:33",
+      "check_time": "",
+      "similarity": 0.1206,
+      "snippet": "#全国首例ai医疗误诊诉讼案系谣言# #全国首例ai医疗误诊诉讼案系谣言# #全国首例AI医疗误诊诉讼案系谣言#自从有了人工智能（AI）之后，不少人开始用AI给自己开方。那么，我们能不能吃AI开的药方呢？我们要明确地知道：AI是没有处方权的，因此无论是法律法规，还是根据国家、地方的相关规定，AI工具肯定是不能够给患者开具处方的。若真有人按照AI开出的药方去吃药，一旦出现问题，AI也是无须担责的。换句话说，AI所开的药方是没有法律保护的。"
+    },
+    {
+      "evidence_id": "ev_0016202",
+      "source_type": "weibo_post",
+      "platform": "微博",
+      "title": "#ai换脸帮我骗过了姥姥#",
+      "claim_text": "#ai换脸帮我骗过了姥姥#",
+      "url": "https://s.weibo.com/weibo?q=%23ai%E6%8D%A2%E8%84%B8%E5%B8%AE%E6%88%91%E9%AA%97%E8%BF%87%E4%BA%86%E5%A7%A5%E5%A7%A5%23",
+      "label": "",
+      "stance": "support",
+      "credibility": "low",
+      "publish_time": "2025-12-18 08:58 转赞人数超过10",
+      "check_time": "",
+      "similarity": 0.1147,
+      "snippet": "#ai换脸帮我骗过了姥姥# #ai换脸帮我骗过了姥姥# 看了一期 Anthropic 官方的访谈视频，邀请了四位有着深厚教育背景的员工坐在一起，聊起了一个让所有人都焦虑的话题：AI 到底会把教育带向何方？Drew 曾是一名高中数学老师，父母也都是教育工作者。Maggie 负责公司的教育团队，家里有两个正在成长的孩子。Ephraim 曾在 MIT 任教，现在有两个正在读大学的孩子。Zoe 则专门负责向教师和学生普及 AI 知识。这四个人的"
+    },
+    {
+      "evidence_id": "ev_0001812",
+      "source_type": "weibo_topic",
+      "platform": "微博",
+      "title": "#ai公司爆雷ceo自称诈骗犯#",
+      "claim_text": "#ai公司爆雷ceo自称诈骗犯#",
+      "url": "https://s.weibo.com/weibo?q=%23ai%E5%85%AC%E5%8F%B8%E7%88%86%E9%9B%B7ceo%E8%87%AA%E7%A7%B0%E8%AF%88%E9%AA%97%E7%8A%AF%23",
+      "label": "",
+      "stance": "neutral",
+      "credibility": "medium",
+      "publish_time": "",
+      "check_time": "",
+      "similarity": 0.1141,
+      "snippet": "#ai公司爆雷ceo自称诈骗犯# #ai公司爆雷ceo自称诈骗犯# 36氪获悉，2024年6月，昔日的上海明星AI公司“极目银河”暴雷了。CEO陈群写了一封自白信便消失，信中写道：“（我）是个诈骗犯......（公司）合计有62亿的资金缺口”。多名“极目银河”前员工表示，算上欠薪、赔偿、报销款，员工普遍被欠的金额大多在10万元以上。 AI诈骗 AI诈骗"
+    },
+    {
+      "evidence_id": "ev_0005408",
+      "source_type": "weibo_post",
+      "platform": "微博",
+      "title": "#全国首例ai医疗误诊诉讼案系谣言#",
+      "claim_text": "#全国首例ai医疗误诊诉讼案系谣言#",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9B%BD%E9%A6%96%E4%BE%8Bai%E5%8C%BB%E7%96%97%E8%AF%AF%E8%AF%8A%E8%AF%89%E8%AE%BC%E6%A1%88%E7%B3%BB%E8%B0%A3%E8%A8%80%23",
+      "label": "",
+      "stance": "refute",
+      "credibility": "low",
+      "publish_time": "2025年04月12日 16:03",
+      "check_time": "",
+      "similarity": 0.1034,
+      "snippet": "#全国首例ai医疗误诊诉讼案系谣言# #全国首例ai医疗误诊诉讼案系谣言# #全国首例AI医疗误诊诉讼案系谣言#1\\AI目前全国都没有批准直接诊疗，都是叫辅助诊疗，需要医生最后审核，所以，即使发生医疗事故也是那个审核医生担责，进入司法阶段，这医生也不可能甩锅给AI。2\\我们这边有医院，开始基于deepseek辅助生成病历，这倒是完全有可能，而且，可以极大节省一线医生的工作量。 AI谣言 AI虚假信息"
+    },
+    {
+      "evidence_id": "ev_0000950",
+      "source_type": "weibo_topic",
+      "platform": "微博",
+      "title": "#被ai换脸冒名了可以如此维权#",
+      "claim_text": "#被ai换脸冒名了可以如此维权#",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%A2%ABai%E6%8D%A2%E8%84%B8%E5%86%92%E5%90%8D%E4%BA%86%E5%8F%AF%E4%BB%A5%E5%A6%82%E6%AD%A4%E7%BB%B4%E6%9D%83%23",
+      "label": "",
+      "stance": "neutral",
+      "credibility": "medium",
+      "publish_time": "",
+      "check_time": "",
+      "similarity": 0.0973,
+      "snippet": "#被ai换脸冒名了可以如此维权# #被ai换脸冒名了可以如此维权# AI换脸 深度伪造"
+    }
+  ],
+  "method": "本地证据库相似检索 + 可解释规则评分；AI 生成风险仅作为辅助信号"
+}

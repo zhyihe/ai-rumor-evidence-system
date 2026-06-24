@@ -1,0 +1,44 @@
+﻿{
+  "platform": "douyin",
+  "input_text": "男子用AI造谣青岛崂山索道遇险被拘。",
+  "query_plan": {
+    "facts": {
+      "subjects": [
+        "索道遇险"
+      ],
+      "times": [],
+      "locations": [],
+      "claim_sentences": [
+        "男子用AI造谣青岛崂山索道遇险被拘"
+      ]
+    },
+    "queries": [
+      "索道遇险 辟谣",
+      "索道遇险 声明"
+    ]
+  },
+  "results": [],
+  "failures": [
+    {
+      "query": "索道遇险 辟谣",
+      "reason": "login_required",
+      "body_head": "精选 推荐 搜索 关注 朋友 我的 直播 放映厅 短剧 小游戏 搜索 充值 客户端 壁纸 通知 投稿 登录 综合 视频 用户 直播 多列 单列 筛选",
+      "debug_html": "C:\\Users\\123\\Desktop\\谣言\\ai_rumor_evidence_system\\output\\douyin_debug\\索道遇险_辟谣_login_required.html",
+      "debug_screenshot": "C:\\Users\\123\\Desktop\\谣言\\ai_rumor_evidence_system\\output\\douyin_debug\\索道遇险_辟谣_login_required.png"
+    }
+  ],
+  "query_statuses": [
+    {
+      "query": "索道遇险 辟谣",
+      "status": "login_required",
+      "card_count": "0",
+      "url": "https://www.douyin.com/search/%E7%B4%A2%E9%81%93%E9%81%87%E9%99%A9%20%E8%BE%9F%E8%B0%A3?type=general",
+      "title": ""
+    }
+  ],
+  "summary": {
+    "best_stance": "login_required",
+    "best_authority_score": 0.0,
+    "message": "抖音搜索页需要登录后查看更多结果；请使用 --headed 手动登录后再测试，系统不会绕过登录限制。"
+  }
+}

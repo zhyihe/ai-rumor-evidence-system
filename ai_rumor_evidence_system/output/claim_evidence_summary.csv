@@ -1,0 +1,61 @@
+﻿claim,source_layer,platform,source_name,stance,credibility,similarity,authority_score,url,summary,status
+"教育局取消高考
+教育局取消高考",final_risk,system,risk_assessment,低谣言风险,derived,,0.36,,输入内容与历史谣言样本存在弱相似命中。；当前事件分类为“政策/教育/法律类”，向量检索发现与历史谣言样本存在中等相似度，按该类别历史相似权重计入风险。；微博未发现足够强的官方支持或官方反驳。；官方网页/新闻检索到相关结果，但未形成明确的官方支持或反驳。；官方网页/新闻检索结果中出现与输入内容高度相关的辟谣、虚假视频或处罚线索。；文本属于“政策/教育/法律类”，并包含该类别中的强可核验断言；在已检索微博和官方网页后仍未发现权威确认，因此按类别阈值提高风险。；检索结果中发现 2 条与输入主体/事件相关的辟谣、澄清、否认或打假线索，按证据数量动态提高风险。；检索结果中发现 7 条相关但非强权威的传播/讨论线索，说明该说法存在传播面，按弱证据计入风险。；检索结果中发现 1 条相关权威证实/公告线索，按证据数量动态降低风险。；政策/政务类检索结果中已有相关权威支持线索，且未发现强权威反驳；按证据优先原则降低为低风险或中低风险。,step2_need_weibo_authority_check
+"教育局取消高考
+教育局取消高考",historical_rumor,中国互联网联合辟谣平台,mcfend_news,historical_rumor_match,medium,0.1504,,https://www.piyao.org.cn/20240115/3337502ff2b941b48314dd93a909a55c/c.html,义务教育教学改革实验区“缩短学制”“取消中考,factcheck_rumor
+"教育局取消高考
+教育局取消高考",historical_rumor,中国互联网联合辟谣平台,mcfend_news,historical_rumor_match,medium,0.1312,,https://www.piyao.org.cn/20230327/f9195502a2d04777839d4a159e26f7cd/c.html,教育部发通知，2023年高考难度大调整,factcheck_rumor
+"教育局取消高考
+教育局取消高考",historical_rumor,中国互联网联合辟谣平台,mcfend_news,historical_rumor_match,medium,0.1203,,https://www.piyao.org.cn/20240527/ec36e84400b042bbb471480852117d78/c.html,湖南职称申报取消“高门槛”，允许按毕业年限直接申报,factcheck_rumor
+"教育局取消高考
+教育局取消高考",historical_vector_rumor,中国互联网联合辟谣平台,mcfend_news,historical_vector_match,medium,0.2121,,https://www.piyao.org.cn/20230508/1fab4f8abcf4426899d7c187c9a3f15d/c.html,淄博取消城管,tfidf_char_ngram
+"教育局取消高考
+教育局取消高考",historical_vector_rumor,微博,mcfend_news,historical_vector_match,medium,0.2079,,,#河南高考##高考分数线##河南高考分数线# 这个认真的吗。。,tfidf_char_ngram
+"教育局取消高考
+教育局取消高考",historical_vector_rumor,中国互联网联合辟谣平台,mcfend_news,historical_vector_match,medium,0.1612,,https://www.piyao.org.cn/20230327/f9195502a2d04777839d4a159e26f7cd/c.html,教育部发通知，2023年高考难度大调整,tfidf_char_ngram
+"教育局取消高考
+教育局取消高考",historical_vector_rumor,中国互联网联合辟谣平台,mcfend_news,historical_vector_match,medium,0.1488,,https://www.piyao.org.cn/20240115/3337502ff2b941b48314dd93a909a55c/c.html,义务教育教学改革实验区“缩短学制”“取消中考,tfidf_char_ngram
+"教育局取消高考
+教育局取消高考",historical_vector_rumor,微博,mcfend_news,historical_vector_match,medium,0.1476,,,#高考成绩##河南省高考分数线# 河南省高考分数线出来了？是真是假,tfidf_char_ngram
+"教育局取消高考
+教育局取消高考",historical_vector_rumor,中国互联网联合辟谣平台,mcfend_news,historical_vector_match,medium,0.1473,,https://www.piyao.org.cn/20250616/7622161c14bd4aa181f6bca4853199a5/c.html,山西长治有醉酒女生参加高考,tfidf_char_ngram
+"教育局取消高考
+教育局取消高考",historical_vector_rumor,微博,mcfend_news,historical_vector_match,medium,0.1452,,,#高考#杭州 丢失准考证的孩子注意了，拜托大家转发。,tfidf_char_ngram
+"教育局取消高考
+教育局取消高考",historical_vector_rumor,中国互联网联合辟谣平台,mcfend_news,historical_vector_match,medium,0.145,,https://www.piyao.org.cn/20250606/ca675a42521743d182b72408f63f0aeb/c.html,高考倒计时，AI押题命中率98%,tfidf_char_ngram
+"教育局取消高考
+教育局取消高考",platform_summary,weibo,weibo,uncertain,platform_status,,0.0311,,未发现足够强的官方支持或官方反驳，需要人工复核。,ok
+"教育局取消高考
+教育局取消高考",platform_result,weibo,C科技,official_support,ordinary,0.0887,0.0311,https://weibo.com/1823630913/PxBJvrwrE?refer_flag=1001030103_,#内蒙古通报那尔那茜有关核查情况#目前来看，高考报名材料造假，会取消那尔那茜的高考成绩，取消上戏的毕业证、学位证！ 那尔那茜的星途没了！ #那尔那茜涉嫌高考报名材料造假#,"subject_match=True,event_match=True"
+"教育局取消高考
+教育局取消高考",platform_result,weibo,记录者寒冰,official_support,ordinary,0.0731,0.0256,https://weibo.com/1433496763/PxBXeedNg?refer_flag=1001030103_,#内蒙古通报那尔那茜有关核查情况# 高考报名材料造假，单这一条调查核实的话，之后的高考成绩和国内大学的学历，学位证，毕业证都要按规定取消了。一步一步来，等内蒙古方面关于她高考资格的最终通报吧。这事儿闹了这么多天，有通报总好过没有。,"subject_match=True,event_match=True"
+"教育局取消高考
+教育局取消高考",platform_result,weibo,陈里,mention,ordinary,0.0668,0.0234,https://weibo.com/1737979690/Ja4rk1oTk?refer_flag=1001030103_,暖新闻超话#安徽歙县因暴雨高考语文延期#【#安徽歙县考生坐船去高考# 暴雨致考试时间调整】7月7日，安徽黄山，歙县受暴雨天气影响，部分区域内涝严重，多地道路无法通行，考生只能乘船赶赴考场。据新安晚报：相关部门表示高考尚未开始，考试时间或有调整。时间还没最终确定，已经送去省考试院报批了。据潇湘晨报，歙县高考因暴雨上午语文考试取消。@沸点视频 L沸点视频的微博,"subject_match=True,event_match=True"
+"教育局取消高考
+教育局取消高考",platform_result,weibo,梨视频,mention,ordinary,0.0527,0.0185,https://weibo.com/6004281123/Ja5fLcI6I?refer_flag=1001030103_,#歙县灾情航拍#【#受暴雨影响歙县仅500名高考生抵达考场#】7月7日，安徽歙县因暴雨取消上午的高考语文考试。截至上午10点，该县2000多名考生，只有500多名抵达考场。受持续暴雨影响和上游洪峰影响，安徽歙县境内多条河流水位上涨，河水倒灌进城区，导致城区多地积水严重。#歙县3/4高考生未赶到考场#@一手Video L一手video的秒拍视频 收起d,"subject_match=True,event_match=True"
+"教育局取消高考
+教育局取消高考",platform_result,weibo,星卅Allen,official_support,ordinary,0.0486,0.017,https://weibo.com/5524163587/PxBNqleqX?refer_flag=1001030103_,#内蒙古通报那尔那茜有关核查情况# 所以说最后只查出来了高考报名材料作假啊？那最后这个本科学历会被取消还是咋的啊，那么一大篇我看的都晕字了,"subject_match=True,event_match=True"
+"教育局取消高考
+教育局取消高考",platform_result,weibo,Luinosia-,official_refute,ordinary,0.0165,0.0058,https://weibo.com/2925335987/IzyVaBEW6?refer_flag=1001030103_,#驻英国大使回应留学生回国#下面评论我真的是看得我心凉。我在英国高考被取消了，课也停了，我不回国我在国外干什么呢？无缘无助，父母朋友家人都不在身边，疫情也逐渐严重。当国内疫情严重的时候我在英国一直吊着心担心国内问题；一直在跟外国人解释帮中国辟谣。英国疫情刚开始起步的时候我就已经很着急了因为我知道国内是怎么样的一个趋势。然而这边政府能说出“herd immun,"subject_match=True,event_match=True"
+"教育局取消高考
+教育局取消高考",platform_summary,official_web_news,official_web_news,uncertain,platform_status,,0.5529,,检索到相关网页/新闻，但暂未形成明确官方支持或官方反驳。,ok
+"教育局取消高考
+教育局取消高考",platform_result,official_web_news,"关于 高考 , 教育部 最新发布→已 取消 ......",official_support,official_like,0.1727,0.5529,http://mp.weixin.qq.com/s?src=11&timestamp=1782265236&ver=6801&signature=GmZiK2EONtk30M3C2SuWsipgTLyYYCiRi9KCBu-7IUIqAqnj-MhM2yKj0T1dSkjYz0kE2Asg0zxxOJD3K8O*077IfbRf*yMFpLPPyieNKo2dhSVgFzpRq9t2NQC0ktHK&new=1,"关于 高考 , 教育部 最新发布→已 取消 ......","subject_match=True,event_match="
+"教育局取消高考
+教育局取消高考",platform_result,official_web_news,【 辟谣 】“ 高考 纳入义务教育”“中考 取消 ”!教育部发声:这些...,official_refute,ordinary,0.1919,0.3158,http://mp.weixin.qq.com/s?src=11&timestamp=1782265234&ver=6801&signature=X**yop2D5YG9rXsVnbwDYl5cC0g93mO1t-06MlJiQdFiIOreMxlNNiT72TwR4nWCEkBrhrAYG0vBJCZmnI2uv4UtubF9jxY7i0blJ0fxiBEoprWIcP-ilitwDFnl2IAS&new=1,【 辟谣 】“ 高考 纳入义务教育”“中考 取消 ”!教育部发声:这些...,"subject_match=True,event_match="
+"教育局取消高考
+教育局取消高考",platform_result,official_web_news,科学网— 教育部 官员撰文反对 取消 高考 全国统考,mention,ordinary,0.3137,0.2204,/link?url=hedJjaC291M8qZ2TiUFmUyDO5RtBD1F0wJZ_gbvtu6u9WxD3O1ZIygIHywAc-6mI8vrbm_TChJM.,科学网— 教育部 官员撰文反对 取消 高考 全国统考,"subject_match=True,event_match="
+"教育局取消高考
+教育局取消高考",platform_result,official_web_news,"取消 中、 高考 ,教育就不内卷了吗？|中考|择校|中 高考 |辅导班|升学考试|...",mention,ordinary,0.2613,0.2036,/link?url=hedJjaC291NbWrwHYHKCyPQj_ei8OKC13fJZ5YRQyvhRulVBXaOhy7yBwPl5bIlI0ztd7q5nl6o.,"取消 中、 高考 ,教育就不内卷了吗？|中考|择校|中 高考 |辅导班|升学考试|...","subject_match=True,event_match="
+"教育局取消高考
+教育局取消高考",platform_result,official_web_news,"谣传 ,普及高中并不等于 取消高考 从目前来看,教育部还没有相关的...",mention,ordinary,0.2169,0.1894,/link?url=hedJjaC291PD0T3DYzJqFDoBhFbePHverMT37-y5-h6HuIjAhB-V8l-sN1qJCPPT,"谣传 ,普及高中并不等于 取消高考 从目前来看,教育部还没有相关的...","subject_match=True,event_match="
+"教育局取消高考
+教育局取消高考",platform_result,official_web_news,学生会收到 取消高考 资格的 短信 -今日头条,mention,ordinary,0.2161,0.1891,/link?url=hedJjaC291PD0T3DYzJqFDoBhFbePHveP89JZJyfrfTawd0uNmKn9Vc5l1RQeYb-q9Y_VloGZf4.,学生会收到 取消高考 资格的 短信 -今日头条,"subject_match=True,event_match="
+"教育局取消高考
+教育局取消高考",platform_result,official_web_news,"刚刚! 教育部 明确, 取消 !|招生| 高考 |高校|加分_网易订阅",mention,ordinary,0.1764,0.1765,/link?url=hedJjaC291NbWrwHYHKCyPQj_ei8OKC1f7v468fGuhkkztKAWeWytHmldzN1xpUN0ztd7q5nl6o.,"刚刚! 教育部 明确, 取消 !|招生| 高考 |高校|加分_网易订阅","subject_match=True,event_match="
+"教育局取消高考
+教育局取消高考",platform_result,official_web_news,"教育部 发布 通知 ,将 取消 这项 高考 招生,2024年有望落实|特长生|考试_...",official_support,ordinary,0.1501,0.168,/link?url=hedJjaC291NbWrwHYHKCyPQj_ei8OKC1f7v468fGuhnBtIopWBms8Q6JVLze2qcY0ztd7q5nl6o.,"教育部 发布 通知 ,将 取消 这项 高考 招生,2024年有望落实|特长生|考试_...","subject_match=True,event_match="
+"教育局取消高考
+教育局取消高考",platform_result,official_web_news,这6个 高考 谣言别相信_知乎,official_refute,ordinary,0.1671,0.1399,/link?url=hedJjaC291OfPyaFZYFLI4KQWvqt63NBpii2WWk4I2Oz7aL5h_33fg..,这6个 高考 谣言别相信_知乎,"subject_match=True,event_match="
+"教育局取消高考
+教育局取消高考",platform_result,official_web_news,停止高考 正确吗-今日头条,mention,ordinary,0.0572,0.1383,/link?url=hedJjaC291PD0T3DYzJqFDoBhFbePHve3pbAgkwwypkX5WJPs-8aN9qGcFot71pp5_mLcUpWMRc.,停止高考 正确吗-今日头条,"subject_match=True,event_match="

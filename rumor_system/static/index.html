@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>谣言识别系统</title>
+    <link rel="stylesheet" href="/static/styles.css?v=20260526-text-ai" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="app-head">
+        <div>
+          <h1>谣言识别系统</h1>
+          <p>浏览已有核查样本，按 hashtag 分类发现传播主题，并使用模型检测新的新闻内容。</p>
+        </div>
+        <nav class="tabs" aria-label="主导航">
+          <button class="tab active" data-page="home" type="button">首页</button>
+          <button class="tab" data-page="detect" type="button">谣言检测</button>
+          <button class="tab" data-page="profile" type="button">个人信息</button>
+        </nav>
+        <div class="auth-chip" id="authChip">
+          <span id="authUser">未登录</span>
+          <button id="logoutBtn" class="link-button hidden" type="button">退出</button>
+        </div>
+      </header>
+
+      <section id="landingPage" class="page active">
+        <section class="landing-stage">
+          <div class="landing-frame panel">
+            <div class="landing-copy">
+              <span class="eyebrow">Rumor Monitoring Matrix</span>
+              <h2>谣言监测系统</h2>
+              <p>实时聚合高频谣言样本，观察传播主题、来源平台与核查标签。悬停聚焦文本，点击进入首页查看对应分类。</p>
+              <div class="landing-actions">
+                <button id="enterHome" type="button">进入首页</button>
+                <button class="secondary" data-open-detect type="button">进入检测</button>
+              </div>
+            </div>
+            <div class="monitor-shell" aria-label="高频谣言监测框架">
+              <div class="monitor-grid">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="monitor-head">
+                <strong>Rapid Rumor Stream</strong>
+                <small id="landingMeta">正在加载传播样本</small>
+              </div>
+              <div id="landingCloud" class="rumor-cloud"></div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section id="homePage" class="page">
+        <section class="portal-layout">
+          <aside class="panel category-panel">
+            <h2>核查分类</h2>
+            <div id="categoryList" class="category-list"></div>
+          </aside>
+
+          <section class="portal-main">
+            <div class="portal-hero panel">
+              <div>
+                <span class="eyebrow">MCFEND Rumor Intelligence</span>
+                <h2>浏览已有核查样本，快速观察高频传播主题</h2>
+                <p>左侧按 hashtag 分类筛选，右侧展示当前 CSV 数据中的标题、平台、摘要和核查标签。</p>
+              </div>
+              <button class="hero-action" data-open-detect type="button">进入检测</button>
+            </div>
+
+            <div class="portal-content panel">
+              <div class="panel-head">
+                <div>
+                  <h2 id="rumorFeedTitle">全部 核查信息流</h2>
+                  <p id="rumorFeedMeta">展示当前分类下已收录的核查样本。</p>
+                </div>
+              </div>
+              <div class="rumor-list">
+                <div id="rumorTrack" class="rumor-track"></div>
+              </div>
+              <div class="pager-bar">
+                <label>
+                  每页
+                  <select id="pageSize">
+                    <option value="10" selected>10 条</option>
+                    <option value="20">20 条</option>
+                    <option value="30">30 条</option>
+                    <option value="50">50 条</option>
+                  </select>
+                </label>
+                <div class="pager-actions">
+                  <button id="prevPage" type="button">上一页</button>
+                  <span id="pageInfo">1 / 1</span>
+                  <button id="nextPage" type="button">下一页</button>
+                </div>
+                <form id="jumpForm" class="jump-form">
+                  <span>跳转到</span>
+                  <input id="jumpPage" name="jumpPage" type="number" min="1" value="1" />
+                  <button type="submit">确定</button>
+                </form>
+              </div>
+            </div>
+          </section>
+
+        </section>
+      </section>
+
+      <section id="loginPage" class="page">
+        <section class="login-layout">
+          <div class="panel login-panel">
+            <div class="panel-head">
+              <div>
+                <span class="eyebrow">Secure Access</span>
+                <h2>登录后进入谣言检测</h2>
+                <p>检测入口需要先确认用户身份。邮箱登录需通过验证码，手机号可用于本地 MVP 登录。</p>
+              </div>
+            </div>
+            <form id="loginForm" class="login-form">
+              <label>
+                邮箱或手机号
+                <div class="login-row">
+                  <input id="loginAccount" name="loginAccount" autocomplete="username" placeholder="name@example.com / 13800138000" />
+                  <button id="sendLoginCode" class="secondary" type="button">发送验证码</button>
+                </div>
+              </label>
+              <label id="loginCodeField" class="hidden">
+                邮箱验证码
+                <input id="loginCode" name="loginCode" inputmode="numeric" maxlength="6" placeholder="请输入 6 位验证码" />
+              </label>
+              <p class="input-help">手机号支持中国大陆 11 位号码；邮箱验证码 10 分钟内有效。</p>
+              <div id="loginNotice" class="notice-box hidden"></div>
+              <div id="loginError" class="error-box hidden"></div>
+              <div class="login-actions">
+                <button type="submit">验证并进入检测</button>
+                <button id="backHomeFromLogin" class="secondary" type="button">返回首页</button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </section>
+
+      <section id="detectPage" class="page">
+        <section id="detectWorkspace" class="workspace single-column">
+          <div class="panel editor">
+            <input id="social_stats_json" type="hidden" value="" />
+            <div class="panel-head">
+              <div>
+                <h2>谣言检测</h2>
+                <p>选择网页链接抓取或手动填写，两种方式都可以进入模型检测。</p>
+              </div>
+              <span id="status" class="status">检查中</span>
+            </div>
+
+            <div class="input-tabs">
+              <button id="urlModeTab" class="active" type="button">网页链接抓取</button>
+              <button id="manualModeTab" type="button">手动填写内容</button>
+            </div>
+
+            <section id="urlInputSection" class="input-section active">
+              <label>
+                网页 URL
+                <div class="url-row">
+                  <input id="source_url" type="url" placeholder="https://example.com/news" />
+                  <button id="extractUrl" type="button" class="secondary">抓取网页</button>
+                </div>
+              </label>
+              <p class="input-help">系统会尝试提取网页标题和正文，提取成功后自动填入手动表单。</p>
+            </section>
+
+            <section id="manualInputSection" class="input-section">
+              <label>
+                标题
+                <input id="title" type="text" placeholder="例如：网传某地自来水含致癌物" />
+              </label>
+
+              <label>
+                正文
+                <textarea id="content" rows="7" placeholder="输入新闻正文或网传内容"></textarea>
+              </label>
+
+              <label>
+                图片 URL
+                <div id="imageDropZone" class="image-drop-zone" tabindex="0">
+                  <input id="imageFileInput" type="file" accept="image/*" hidden />
+                  <div id="imagePreview" class="image-preview hidden"></div>
+                  <div class="image-drop-copy">
+                    <strong>拖拽图片到这里，或点击选择图片</strong>
+                    <span>也可以在下方粘贴图片 URL</span>
+                  </div>
+                </div>
+                <input id="pic_url" type="url" placeholder="https://example.com/image.jpg" />
+              </label>
+
+              <div class="grid">
+                <label>
+                  话题
+                  <input id="hashtag" type="text" placeholder="社会生活 / 医药健康 / 科技" />
+                </label>
+                <label>
+                  平台
+                  <input id="platform" type="text" placeholder="manual" />
+                </label>
+              </div>
+
+              <label>
+                评论，每行一条
+                <textarea id="comments" rows="5" placeholder="是真的吗？求证&#10;感觉像假的&#10;官方辟谣了吗"></textarea>
+              </label>
+
+              <div class="grid stats">
+                <label>
+                  评论数
+                  <input id="comments_count" type="number" min="0" value="0" />
+                </label>
+                <label>
+                  点赞数
+                  <input id="like_sum" type="number" min="0" value="0" />
+                </label>
+                <label>
+                  转发数
+                  <input id="repost_sum" type="number" min="0" value="0" />
+                </label>
+              </div>
+
+              <button id="predict">开始检测</button>
+            </section>
+          </div>
+
+          <aside id="resultPanel" class="panel result hidden">
+            <h2>检测结果</h2>
+            <p>系统完成推理后展示事实/谣言概率。</p>
+            <div id="resultBox" class="result-box">
+              <div id="label" class="label">-</div>
+              <div id="warningBox" class="warning-box hidden"></div>
+              <div class="meter">
+                <div class="meter-row">
+                  <span>事实概率</span>
+                  <strong id="realProb">0%</strong>
+                </div>
+                <div class="bar"><i id="realBar"></i></div>
+              </div>
+              <div class="meter">
+                <div class="meter-row">
+                  <span>谣言概率</span>
+                  <strong id="fakeProb">0%</strong>
+                </div>
+                <div class="bar danger"><i id="fakeBar"></i></div>
+              </div>
+              <p id="checkpoint" class="checkpoint"></p>
+              <div class="spread-search">
+                <button id="searchSpread" class="secondary" type="button">查询传播</button>
+                <div id="spreadError" class="error-box hidden"></div>
+                <div id="spreadResults" class="spread-results hidden"></div>
+              </div>
+              <div class="image-ai-search">
+                <button id="detectImages" class="secondary" type="button">检测图片 AI 风险</button>
+                <div id="imageAiError" class="error-box hidden"></div>
+                <div id="imageAiResults" class="image-ai-results hidden"></div>
+              </div>
+              <div class="text-ai-search">
+                <button id="detectTextAi" class="secondary" type="button">检测文本 AI 风险</button>
+                <div id="textAiError" class="error-box hidden"></div>
+                <div id="textAiResults" class="text-ai-results hidden"></div>
+              </div>
+            </div>
+          </aside>
+        </section>
+      </section>
+
+      <section id="profilePage" class="page">
+        <section class="panel profile">
+          <div class="panel-head">
+            <div>
+              <h2>个人信息</h2>
+              <p>这里集中展示当前本地用户的检测记录概览。</p>
+            </div>
+          </div>
+          <div class="profile-grid">
+            <div id="profileRefreshOverlay" class="refresh-overlay hidden">刷新中...</div>
+            <div><strong id="totalCount">0</strong><span>检测记录</span></div>
+            <div><strong id="fakeCount">0</strong><span>谣言判定</span></div>
+            <div><strong id="realCount">0</strong><span>事实判定</span></div>
+          </div>
+        </section>
+
+        <section class="panel history">
+          <div class="panel-head">
+            <h2>检测历史</h2>
+            <button id="refresh" class="secondary">刷新</button>
+          </div>
+          <div id="historyRefreshWrap" class="refreshable">
+            <div id="historyRefreshOverlay" class="refresh-overlay hidden">刷新中...</div>
+            <table>
+              <thead>
+                <tr>
+                  <th>时间</th>
+                  <th>标题</th>
+                  <th>结果</th>
+                  <th>事实</th>
+                  <th>谣言</th>
+                </tr>
+              </thead>
+              <tbody id="historyBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+    <div id="detailModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <div class="modal-card">
+        <button id="closeDetail" class="modal-close" type="button" aria-label="关闭详情">×</button>
+        <div id="detailLabel" class="label-badge unknown">未知</div>
+        <h2 id="detailTitle">详情</h2>
+        <div id="detailMeta" class="detail-meta"></div>
+        <p id="detailContent" class="detail-content"></p>
+        <button id="toggleDetailContent" class="secondary detail-toggle hidden" type="button">展开全文</button>
+        <div id="detailFields" class="detail-fields"></div>
+        <a id="detailLink" class="source-link hidden" target="_blank" rel="noreferrer">访问来源</a>
+      </div>
+    </div>
+    <div id="spreadModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="spreadModalTitle">
+      <div class="modal-card spread-modal-card">
+        <button id="closeSpreadModal" class="modal-close" type="button" aria-label="关闭传播结果">×</button>
+        <div class="spread-modal-head">
+          <div>
+            <span class="eyebrow">Spread Search</span>
+            <h2 id="spreadModalTitle">相似传播页面</h2>
+            <p id="spreadModalMeta">系统会展示搜索到的相似页面、来源平台和相似度。</p>
+          </div>
+        </div>
+        <div id="spreadModalBody" class="spread-modal-body"></div>
+      </div>
+    </div>
+    <div id="imageAiModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="imageAiModalTitle">
+      <div class="modal-card image-ai-modal-card">
+        <button id="closeImageAiModal" class="modal-close" type="button" aria-label="关闭图片检测结果">×</button>
+        <div class="image-ai-modal-head">
+          <div>
+            <span class="eyebrow">Image AI Detection</span>
+            <h2 id="imageAiModalTitle">图片 AI 风险检测</h2>
+            <p id="imageAiModalMeta">系统会展示图片的 AI 生成概率和真实图片概率。</p>
+          </div>
+        </div>
+        <div id="imageAiModalBody" class="image-ai-modal-body"></div>
+      </div>
+    </div>
+    <div id="textAiModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="textAiModalTitle">
+      <div class="modal-card text-ai-modal-card">
+        <button id="closeTextAiModal" class="modal-close" type="button" aria-label="关闭文本检测结果">×</button>
+        <div class="text-ai-modal-head">
+          <div>
+            <span class="eyebrow">Text AI Detection</span>
+            <h2 id="textAiModalTitle">文本 AI 风险检测</h2>
+            <p id="textAiModalMeta">系统会展示正文的 AI 生成概率和句子级风险。</p>
+          </div>
+        </div>
+        <div id="textAiModalBody" class="text-ai-modal-body"></div>
+      </div>
+    </div>
+    <script src="/static/app.js?v=20260526-text-ai"></script>
+  </body>
+</html>

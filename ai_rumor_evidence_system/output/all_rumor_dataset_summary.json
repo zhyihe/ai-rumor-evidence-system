@@ -1,0 +1,27 @@
+﻿{
+  "output": "C:\\Users\\123\\Desktop\\谣言\\ai_rumor_evidence_system\\output\\all_rumor_dataset.csv",
+  "rows_before_dedupe": 22982,
+  "rows_after_dedupe": 21721,
+  "skipped": {
+    "duplicate_mcfend_news": 1228,
+    "duplicate_ai_rumor_event_positive_review_first": 33
+  },
+  "source_dataset_counts": {
+    "ai_rumor_event_positive_review_first": 114,
+    "jiaozhen_rumor": 795,
+    "mcfend_news": 20812
+  },
+  "source_type_counts": {
+    "constructed_rumor": 114,
+    "factcheck_rumor": 21607
+  },
+  "label_counts": {
+    "rumor": 21721
+  },
+  "input_files": {
+    "jiaozhen_rumor": "C:\\Users\\123\\Desktop\\谣言\\jiaozhen_rumor.csv",
+    "mcfend_news": "C:\\Users\\123\\Desktop\\谣言\\mcfend\\news.csv",
+    "ai_rumor_positive": "C:\\Users\\123\\Desktop\\谣言\\ai_rumor_model\\output_event_review_from_weibo\\ai_rumor_event_positive_review_first.csv"
+  },
+  "note": "This dataset contains unified rumor-positive records only. It intentionally does not distinguish AI rumors as a separate label, and excludes evidence_items.csv, ordinary Weibo posts, facts, and uncertain labels."
+}

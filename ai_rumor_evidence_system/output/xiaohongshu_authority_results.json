@@ -1,0 +1,44 @@
+﻿{
+  "platform": "xiaohongshu",
+  "input_text": "男子用AI造谣青岛崂山索道遇险被拘。",
+  "query_plan": {
+    "facts": {
+      "subjects": [
+        "索道遇险"
+      ],
+      "times": [],
+      "locations": [],
+      "claim_sentences": [
+        "男子用AI造谣青岛崂山索道遇险被拘"
+      ]
+    },
+    "queries": [
+      "索道遇险 辟谣",
+      "索道遇险 声明"
+    ]
+  },
+  "results": [],
+  "failures": [
+    {
+      "query": "索道遇险 辟谣",
+      "reason": "login_required",
+      "body_head": "登录后查看搜索结果 可用 小红书 或 微信 扫码 小红书如何扫码 手机号登录 +86 获取验证码 登录 我已阅读并同意《用户协议》《隐私政策》《儿童/青少年个人信息保护规则》 新用户可直接登录 首页 点点 ai RED 直播 发布 消息 登录 沪ICP备13030189号 | 营业执照 | 2024沪公网安备31010102002533号 | 增值电信业务经营许可证：沪B2-20150021 | 医疗器械网络交易服务第三方平台备案：(沪)网械平台备字[2019]第00006号 | 互联网药品信息服务资格证书：(沪)-经营性-2023-0144 | 违法不良信息举报电话：4006676810 | 上海市互联网举报中心 | 网上有害信息举报专区 | 自营经营者信息 | 网络文化经营许可证：沪网文(2024)1344-086号 | 个性化推荐算法 网信算备310101216601302230019号 © 2014-2026 行吟信息科技（上海）有限公司 地址：上海市黄浦区马当路388号C座 电话：9501-3888 更多 关于我们 沪ICP备13030189号 | 营业执照 | 2024沪公",
+      "debug_html": "C:\\Users\\123\\Desktop\\谣言\\ai_rumor_evidence_system\\output\\xhs_debug\\索道遇险_辟谣_login_required.html",
+      "debug_screenshot": "C:\\Users\\123\\Desktop\\谣言\\ai_rumor_evidence_system\\output\\xhs_debug\\索道遇险_辟谣_login_required.png"
+    }
+  ],
+  "query_statuses": [
+    {
+      "query": "索道遇险 辟谣",
+      "status": "login_required",
+      "card_count": "0",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%B4%A2%E9%81%93%E9%81%87%E9%99%A9+%E8%BE%9F%E8%B0%A3&type=51",
+      "title": "索道遇险 辟谣 - 小红书搜索"
+    }
+  ],
+  "summary": {
+    "best_stance": "login_required",
+    "best_authority_score": 0.0,
+    "message": "小红书网页搜索需要登录后查看；请使用 --headed 手动登录后再测试，系统不会绕过登录限制。"
+  }
+}

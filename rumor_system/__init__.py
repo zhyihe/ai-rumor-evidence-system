@@ -1,0 +1,1 @@
+"""Rumor detection system package."""

@@ -1,0 +1,63 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+
+# Python
+.venv/
+venv/
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Local caches and generated assets
+mcfend_image_cache/
+tmp_tencent_ai/
+$null
+
+# Model checkpoints and large local data
+mcfend_checkpoints/*
+mcfend/*.csv
+!mcfend/news.csv
+*.pt
+*.pth
+*.ckpt
+*.db
+
+# Generated experiment outputs
+*_results.csv
+*_results_detail.csv
+*_test_results.csv
+
+# Current evidence-based risk evaluation system data should be kept.
+!ai_rumor_evidence_system/output/*.csv
+!ai_rumor_evidence_system/output/*.json
+!ai_rumor_evidence_system/output/*.md
+
+# Runtime/debug artifacts for platform automation.
+ai_rumor_evidence_system/output/*_debug/
+ai_rumor_evidence_system/output/**/login*
+ai_rumor_evidence_system/output/**/probe*
+
+# Old model training artifacts are not part of the current risk evaluation upload.
+ai_rumor_model/
+mcfend_checkpoints/
+
+# Browser session data and crawler caches may contain login/cookie state.
+douyin_user_data/
+xiaohongshu_user_data/
+weibo_ai_topic_crawler/user_data/
+multi_platform_ai_rumor_crawler/cache/
+
+# Local Codex logs and generated presentation/document artifacts.
+codex_*.txt
+outputs/
+*.docx
+*.png

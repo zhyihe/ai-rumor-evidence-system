@@ -1,0 +1,35 @@
+﻿source_type,platform,stance,credibility,count
+factcheck_article,Factcheck Lab,refute,high,10
+factcheck_article,HKU Annie Lab,refute,high,5
+factcheck_article,Taiwan FactCheck Center,neutral,high,2
+factcheck_article,Taiwan FactCheck Center,refute,high,24
+factcheck_article,Taiwan FactCheck Center,unclear,high,3
+factcheck_article,mygopen,refute,high,12
+factcheck_article,mygopen,support,high,1
+factcheck_article,中国互联网联合辟谣平台,refute,high,17
+factcheck_article,浸大事实查核,refute,high,27
+review_event,Factcheck Lab,neutral,high,6
+review_event,Factcheck Lab,refute,high,3
+review_event,Factcheck Lab,support,high,1
+review_event,HKU Annie Lab,neutral,high,3
+review_event,HKU Annie Lab,refute,high,2
+review_event,Taiwan FactCheck Center,neutral,high,18
+review_event,Taiwan FactCheck Center,refute,high,9
+review_event,Taiwan FactCheck Center,support,high,2
+review_event,mygopen,neutral,high,10
+review_event,mygopen,refute,high,2
+review_event,mygopen,support,high,1
+review_event,中国互联网联合辟谣平台,neutral,high,2
+review_event,中国互联网联合辟谣平台,refute,high,15
+review_event,微博,neutral,high,661
+review_event,微博,refute,high,1316
+review_event,微博,support,high,198
+review_event,浸大事实查核,neutral,high,19
+review_event,浸大事实查核,refute,high,8
+weibo_post,微博,neutral,low,22025
+weibo_post,微博,refute,low,28659
+weibo_post,微博,support,low,3186
+weibo_post,微博,unclear,low,4
+weibo_topic,微博,neutral,medium,1130
+weibo_topic,微博,refute,medium,928
+weibo_topic,微博,support,medium,117
